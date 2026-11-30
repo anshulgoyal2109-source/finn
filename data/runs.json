@@ -1,5 +1,19 @@
 [
  {
+  "at": "2026-11-30T12:26:33.085Z",
+  "filingsSeen": 110,
+  "newFilings": 1,
+  "ruleClassified": 1,
+  "llmClassified": 0,
+  "enriched": 0,
+  "ledger": [],
+  "sources": {
+   "filings": "screener + bse (16/17 scrips)",
+   "prices": "screener EOD (NSE close, volume, delivery %)"
+  },
+  "usdEquivalent": 0
+ },
+ {
   "at": "2026-11-30T10:42:36.640Z",
   "filingsSeen": 108,
   "newFilings": 1,
@@ -867,20 +881,6 @@
  {
   "at": "2026-11-19T13:41:48.102Z",
   "filingsSeen": 113,
-  "newFilings": 2,
-  "ruleClassified": 2,
-  "llmClassified": 0,
-  "enriched": 0,
-  "ledger": [],
-  "sources": {
-   "filings": "screener + bse (17/17 scrips)",
-   "prices": "screener EOD (NSE close, volume, delivery %)"
-  },
-  "usdEquivalent": 0
- },
- {
-  "at": "2026-11-19T12:15:32.048Z",
-  "filingsSeen": 111,
   "newFilings": 2,
   "ruleClassified": 2,
   "llmClassified": 0,
