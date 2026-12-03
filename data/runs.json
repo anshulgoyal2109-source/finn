@@ -1,5 +1,28 @@
 [
  {
+  "at": "2026-12-03T15:08:36.629Z",
+  "filingsSeen": 131,
+  "newFilings": 0,
+  "ruleClassified": 0,
+  "llmClassified": 0,
+  "enriched": 0,
+  "ledger": [
+   {
+    "stage": "people.extract",
+    "model": "gemini-flash-lite-latest",
+    "calls": 0,
+    "inTok": 0,
+    "outTok": 0,
+    "cached": 1
+   }
+  ],
+  "sources": {
+   "filings": "screener + bse (17/17 scrips)",
+   "prices": "screener EOD (NSE close, volume, delivery %)"
+  },
+  "usdEquivalent": 0
+ },
+ {
   "at": "2026-12-03T14:43:05.814Z",
   "filingsSeen": 131,
   "newFilings": 3,
@@ -1069,20 +1092,6 @@
   "filingsSeen": 113,
   "newFilings": 1,
   "ruleClassified": 1,
-  "llmClassified": 0,
-  "enriched": 0,
-  "ledger": [],
-  "sources": {
-   "filings": "screener + bse (17/17 scrips)",
-   "prices": "screener EOD (NSE close, volume, delivery %)"
-  },
-  "usdEquivalent": 0
- },
- {
-  "at": "2026-11-23T14:08:59.300Z",
-  "filingsSeen": 113,
-  "newFilings": 0,
-  "ruleClassified": 0,
   "llmClassified": 0,
   "enriched": 0,
   "ledger": [],
