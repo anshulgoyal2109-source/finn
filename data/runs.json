@@ -1,5 +1,28 @@
 [
  {
+  "at": "2026-12-17T18:06:20.938Z",
+  "filingsSeen": 129,
+  "newFilings": 0,
+  "ruleClassified": 0,
+  "llmClassified": 0,
+  "enriched": 0,
+  "ledger": [
+   {
+    "stage": "people.extract",
+    "model": "gemini-flash-lite-latest",
+    "calls": 0,
+    "inTok": 0,
+    "outTok": 0,
+    "cached": 1
+   }
+  ],
+  "sources": {
+   "filings": "screener + bse (17/17 scrips)",
+   "prices": "screener EOD (NSE close, volume, delivery %)"
+  },
+  "usdEquivalent": 0
+ },
+ {
   "at": "2026-12-17T16:41:25.786Z",
   "filingsSeen": 129,
   "newFilings": 2,
@@ -1530,19 +1553,5 @@
    "prices": "screener EOD (NSE close, volume, delivery %)"
   },
   "usdEquivalent": 0.00018
- },
- {
-  "at": "2026-11-30T12:26:33.085Z",
-  "filingsSeen": 110,
-  "newFilings": 1,
-  "ruleClassified": 1,
-  "llmClassified": 0,
-  "enriched": 0,
-  "ledger": [],
-  "sources": {
-   "filings": "screener + bse (16/17 scrips)",
-   "prices": "screener EOD (NSE close, volume, delivery %)"
-  },
-  "usdEquivalent": 0
  }
 ]
