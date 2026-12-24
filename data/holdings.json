@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T10:38:13.095Z",
+ "updatedAt": "2026-12-24T17:49:32.050Z",
  "holdings": [
   {
    "ticker": "RELIANCE",
@@ -131,7 +131,7 @@
    "ticker": "PERSISTENT",
    "name": "Persistent Systems",
    "sector": "IT - Software",
-   "size": "Mid",
+   "size": "Large",
    "screenerId": 2458,
    "warehouseId": 6597853,
    "bseCode": "533179"
